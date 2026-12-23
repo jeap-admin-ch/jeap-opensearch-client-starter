@@ -11,6 +11,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Update parent from 15.4.1 to 15.5.0
 - update jeap-starter from 25.52.0 to 25.53.1
 - No changes. Republished to fix a missing artifact in the previous release.
+- update jeap-opensearch-index-type from 1.84.0 to 1.85.0
 
 ## [3.53.0] - 2026-12-21
 
