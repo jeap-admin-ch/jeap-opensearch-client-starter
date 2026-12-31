@@ -10,6 +10,7 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - Update parent from 15.9.0 to 15.9.1
 - update jeap-opensearch-index-type from 1.89.0 to 1.90.0
+- update jeap-starter from 25.57.0 to 25.58.0
 
 ## [3.58.0] - 2026-12-30
 
